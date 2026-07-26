@@ -108,7 +108,7 @@
 
 - name: 최*열
   generation: 9
-  company: 크래프트테크놀로지스
+  company: 미래에셋증권
 
 - name: 손*기
   generation: 9
@@ -121,3 +121,8 @@
 - name: 정*빈
   generation: 10
   company: 우리은행
+
+- name: 최*우
+  generation: 10
+  company: KIS자산평가
+
