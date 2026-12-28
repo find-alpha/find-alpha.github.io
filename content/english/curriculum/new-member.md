@@ -58,7 +58,7 @@ FIND-A의 신입 학회원은 1학기 동안 매주 토요일 약 3~4시간 동�
 
 * **QA팀 주요 교재**
   * *Quantitative Equity Portfolio Management*
-  * *Machine Learning for Algorithmic Trading*
+  * *Machine Learning for Trading - 3rd Edition*
 * **FE팀 주요 교재**
   * *Paul Wilmott Introduces Quantitative Finance*
   * *Fundamentals of Futures and Options Markets, Global Edition*
