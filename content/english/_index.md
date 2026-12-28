@@ -10,7 +10,7 @@ banner:
     link: "/alumni/"
   button:
     enable: true
-    label: "13기 지원하기"
+    label: "14기 지원하기"
     link: "https://find-alpha.github.io/apply/"
 
 # # Features
