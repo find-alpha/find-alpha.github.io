@@ -110,6 +110,10 @@
   generation: 9
   company: 유리자산운용
 
+- name: 김*호
+  generation: 9
+  company: LS증권
+
 - name: 이*준
   generation: 10
   company: NH투자증권
@@ -124,4 +128,16 @@
 
 - name: 심*성
   generation: 11
-  company: LS증권 패시브운용팀
+  company: LS증권
+
+- name: 장*이
+  generation: 12
+  company: 우리자산운용
+
+- name: 임*성
+  generation: 12
+  company: 코스콤
+
+- name: 황*선
+  generation: 12
+  company: 한화자산운용
