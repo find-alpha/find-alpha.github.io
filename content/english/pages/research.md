@@ -8,6 +8,9 @@ description: "FIND-A 연구 이력입니다."
 draft: false
 ---
 
+## 2026
+ - 이우진, 장민준, 김진영, 손영인, 이태경. Performance-Aware Latent Factors: From Portfolio Utility Back to Asset Pricing. 대한산업공학회 2026 추계학술대회, 포스터 발표.
+
 ## 2025
  - 조진형 외 1명, [Do GPs truly present fair value? The case of continuation funds](https://doi.org/10.1016/j.intfin.2025.102265), Journal of International Financial Markets, Institutions and Money, 107, 102265
 
